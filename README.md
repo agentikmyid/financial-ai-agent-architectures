@@ -102,6 +102,7 @@ python examples/08_adversarial_trading_debate.py
 
 ## 🌐 Ekosistem Repositori Agentik Lainnya
 
+- 🤖 **[agentik-code](https://github.com/agentikmyid/agentik-code)** — Autonomous AI Coding Agent CLI berbasis terminal dengan multi-step tool calling, diff preview, dan switch 8 model QRIS.
 - 🛠️ **[agentik-cli](https://github.com/agentikmyid/agentik-cli)** — CLI untuk cek kesehatan koneksi gateway, benchmark latency model, dan auto-setup config IDE/CLI.
 - ⚡ **[cara-pakai-claude-cursor-tanpa-kartu-kredit](https://github.com/agentikmyid/cara-pakai-claude-cursor-tanpa-kartu-kredit)** — Panduan & config siap pakai Cursor, Claude Code CLI, Cline, Roo Code, Codex CLI, OpenCode, dan n8n via QRIS.
 - 🏠 **[Profil Resmi @agentikmyid](https://github.com/agentikmyid)** — Ringkasan layanan & tautan resmi Agentik.my.id.
