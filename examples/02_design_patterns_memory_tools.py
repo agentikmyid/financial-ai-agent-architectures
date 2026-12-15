@@ -23,7 +23,7 @@ class FinancialAgentWithMemory:
         augmented_messages[-1] = {"role": "user", "content": user_input + state_prompt}
 
         response = client.chat.completions.create(
-            model="claude-sonnet-4-6",
+            model=os.getenv("AGENTIK_REASONING_MODEL", "gemini-4-neon"),
             messages=augmented_messages,
             temperature=0.2
         )

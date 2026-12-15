@@ -15,7 +15,7 @@ def stage_2_valuation_node(data):
     print("[State 2: Valuation Node] Mengevaluasi kewajaran harga...")
     prompt = f"Data {data['ticker']}: P/E {data['pe_ratio']}x, Debt/Equity {data['debt_equity']}. Tentukan status: CHEAP / FAIR / EXPENSIVE dalam 1 kata."
     res = client.chat.completions.create(
-        model="gemini-3.8-flash-high",
+        model=os.getenv("AGENTIK_FAST_MODEL", "gemini-4-hydrogen"),
         messages=[{"role": "user", "content": prompt}],
         max_tokens=10
     )

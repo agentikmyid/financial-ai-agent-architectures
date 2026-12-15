@@ -21,7 +21,7 @@ def deep_search_planner(target_subject):
     """
 
     res = client.chat.completions.create(
-        model="claude-sonnet-4-6",
+        model=os.getenv("AGENTIK_REASONING_MODEL", "gemini-4-neon"),
         messages=[{"role": "user", "content": prompt}]
     )
     return res.choices[0].message.content

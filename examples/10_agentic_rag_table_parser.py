@@ -34,7 +34,7 @@ def query_financial_table_rag(table_markdown, question):
     """
 
     res = client.chat.completions.create(
-        model="claude-sonnet-4-6",
+        model=os.getenv("AGENTIK_REASONING_MODEL", "gemini-4-neon"),
         messages=[{"role": "user", "content": prompt}],
         temperature=0.0
     )

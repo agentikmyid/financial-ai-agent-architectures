@@ -1,15 +1,16 @@
 # 🏛️ Financial AI Agent Architectures & Quantitative Blueprints
 
 [![Website](https://img.shields.io/badge/Gateway-agentik.my.id-0070f3?style=flat-square&logo=cloudflare&logoColor=white)](https://agentik.my.id)
-[![Payment](https://img.shields.io/badge/TopUp-QRIS%20Instant-E31E24?style=flat-square)](https://agentik.my.id)
-[![Models](https://img.shields.io/badge/Models-Claude%204.6%20%7C%20Gemini%203.8%20%7C%20GPT--OSS-00A67E?style=flat-square)](https://agentik.my.id)
+[![Models](https://img.shields.io/badge/Models-Gemini%204%20%7C%20DeepSeek%20V4.1%20%7C%20GLM%205.3-00A67E?style=flat-square)](https://agentik.my.id/models)
+[![Payment](https://img.shields.io/badge/TopUp-QRIS%20Mulai%20Rp10K-E31E24?style=flat-square)](https://agentik.my.id/dashboard)
+[![DeepScan](https://img.shields.io/badge/Live%20Demo-On--Chain%20DeepScan-6366f1?style=flat-square)](https://agentik.my.id/deepscan)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
 Cetak biru arsitektur lengkap (**12 Bab Komprehensif**), pola desain (*design patterns*), diagram sistem, dan implementasi kode Python untuk membangun **Autonomous Financial AI Agents**, **Multi-Agent Trading Committee**, dan **Agentic RAG Keuangan**.
 
-Dirancang sebagai kerangka kerja referensi teknis institusional oleh tim rekayasa sistem Agentik, memadukan metodologi quantitative finance, arsitektur multi-agent otonom (Adversarial Debate & Committee), dan protokol mitigasi risiko trading berkecepatan tinggi.
+Dirancang sebagai referensi teknis oleh tim rekayasa sistem **[Agentik.my.id](https://agentik.my.id)** — memadukan metodologi quantitative finance, arsitektur multi-agent otonom (*Adversarial Debate & Committee*), dan protokol mitigasi risiko untuk sistem produksi.
 
-Didukung penuh oleh **[Agentik.my.id](https://agentik.my.id)** (AI API Gateway lokal pertama di Indonesia dengan pembayaran instan QRIS).
+Semua contoh kode kompatibel langsung dengan **[8 model AI terverifikasi di Agentik](https://agentik.my.id/models)** (`gemini-4-hydrogen`, `gemini-4-neon`, `deepseek-v4.1-flash`, `glm-5.3`) via OpenAI SDK dan pembayaran prabayar **QRIS mulai Rp 10.000** tanpa kartu kredit internasional.
 
 ---
 
@@ -36,7 +37,7 @@ Setiap bab memiliki dokumen panduan arsitektur dan **1 script Python mandiri** y
 
 ## 🏛️ Desain Arsitektur: Multi-Agent Investment Committee
 
-```
+```text
                          ┌─────────────────────────────────┐
                          │   Real-Time Data Feed & News    │
                          └────────────────┬────────────────┘
@@ -69,7 +70,7 @@ Setiap bab memiliki dokumen panduan arsitektur dan **1 script Python mandiri** y
 
 ## ⚡ Eksekusi Cepat dengan API Agentik.my.id (QRIS)
 
-Semua script Python dalam direktori `examples/` siap dijalankan menggunakan OpenAI SDK resmi tanpa membutuhkan kartu kredit internasional.
+Semua script Python dalam direktori [`examples/`](examples/) siap dijalankan menggunakan OpenAI SDK resmi dan dapat dikustomisasi modelnya lewat variabel lingkungan (default menggunakan `gemini-4-hydrogen` untuk router/eksekusi cepat dan `gemini-4-neon` untuk analisis penalaran).
 
 ### 1. Pasang Dependensi
 ```bash
@@ -77,18 +78,18 @@ pip install -r requirements.txt
 ```
 
 ### 2. Atur Variabel Lingkungan
-Salin file `.env.example` menjadi `.env`:
+Salin file [`.env.example`](.env.example) menjadi `.env`:
 ```bash
 cp .env.example .env
 ```
-Lalu masukkan API Key dari dashboard **[Agentik.my.id](https://agentik.my.id)**.
+Lalu masukkan API Key dari **[Client Portal Agentik.my.id](https://agentik.my.id/dashboard)** (disarankan pakai **[Virtual Child Key dengan Spend Limit](https://agentik.my.id/artikel/kontrol-api-key-mandiri-roll-key-spend-limit)** untuk riset & eksperimen).
 
-### 3. Jalankan Contoh Skrip (Contoh: Bab 08 - Adversarial Debate)
+### 3. Jalankan Contoh Skrip (Contoh: Bab 08 — Adversarial Debate)
 ```bash
 python examples/08_adversarial_trading_debate.py
 ```
 
-*Top-up saldo instan mulai Rp10.000 via QRIS (GoPay, DANA, OVO, BCA, Livin) langsung di [Agentik.my.id](https://agentik.my.id).*
+*Lihat daftar lengkap ID model & spesifikasi konteks 1M token di **[Katalog Model Agentik](https://agentik.my.id/models)** atau coba demo live AI agent on-chain di **[On-Chain DeepScan Radar](https://agentik.my.id/deepscan)**.*
 
 ---
 
@@ -98,4 +99,12 @@ python examples/08_adversarial_trading_debate.py
 - **[Matriks Keputusan (cheatsheet.md)](cheatsheet.md):** Kapan menggunakan Single-Agent vs Multi-Agent.
 
 ---
-*Dikelola oleh tim rekayasa sistem [Agentik.my.id](https://agentik.my.id) untuk riset AI otonom & quant trading Indonesia.*
+
+## 🌐 Ekosistem Repositori Agentik Lainnya
+
+- 🛠️ **[agentik-cli](https://github.com/agentikmyid/agentik-cli)** — CLI untuk cek kesehatan koneksi gateway, benchmark latency model, dan auto-setup config IDE/CLI.
+- ⚡ **[cara-pakai-claude-cursor-tanpa-kartu-kredit](https://github.com/agentikmyid/cara-pakai-claude-cursor-tanpa-kartu-kredit)** — Panduan & config siap pakai Cursor, Claude Code CLI, Cline, Roo Code, Codex CLI, OpenCode, dan n8n via QRIS.
+- 🏠 **[Profil Resmi @agentikmyid](https://github.com/agentikmyid)** — Ringkasan layanan & tautan resmi Agentik.my.id.
+
+---
+*Dikelola oleh tim rekayasa sistem [Agentik.my.id](https://agentik.my.id) · Status Layanan: [agentik.my.id/status](https://agentik.my.id/status) · Telegram: [@agentikmyid](https://t.me/agentikmyid).*

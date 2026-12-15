@@ -24,7 +24,7 @@ def audit_fundamental_emiten(ticker, metrics):
     """
 
     res = client.chat.completions.create(
-        model="claude-sonnet-4-6",
+        model=os.getenv("AGENTIK_REASONING_MODEL", "gemini-4-neon"),
         messages=[{"role": "user", "content": prompt}],
         temperature=0.1
     )

@@ -11,7 +11,7 @@ client = OpenAI(
 def non_agentic_call(ticker):
     print(f"1. Meminta analisis biasa tanpa tool untuk {ticker}...")
     res = client.chat.completions.create(
-        model="claude-sonnet-4-6",
+        model=os.getenv("AGENTIK_REASONING_MODEL", "gemini-4-neon"),
         messages=[{"role": "user", "content": f"Berapa harga saham {ticker} hari ini?"}],
         max_tokens=100
     )
@@ -38,15 +38,15 @@ tools = [
 def agentic_tool_call(ticker):
     print(f"2. Meminta analisis agentic dengan tool definition untuk {ticker}...")
     res = client.chat.completions.create(
-        model="claude-sonnet-4-6",
+        model=os.getenv("AGENTIK_REASONING_MODEL", "gemini-4-neon"),
         messages=[{"role": "user", "content": f"Periksa harga terkini untuk {ticker} dan hitung jika ada anomali volume."}],
         tools=tools
     )
     msg = res.choices[0].message
     if msg.tool_calls:
         tool = msg.tool_calls[0]
-        print(f"✅ Agen memutuskan memanggil fungsi eksternal: {tool.function.name}")
-        print(f"✅ Parameter yang dikirim: {tool.function.arguments}")
+        print(f"âœ… Agen memutuskan memanggil fungsi eksternal: {tool.function.name}")
+        print(f"âœ… Parameter yang dikirim: {tool.function.arguments}")
     return msg
 
 if __name__ == "__main__":
